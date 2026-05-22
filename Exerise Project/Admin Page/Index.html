@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bootstrap.min.css">
+</head>
+<body>
+    
+    <div id="demo" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+        <!--slide active-->
+        <ul class="carousel-indicators">
+            <li data-target="#demo" data-slide-to="0" class="active"></li>
+            <li data-target="#demo" data-slide-to="1" ></li>
+            <li data-target="#demo" data-slide-to="2" ></li>
+        </ul>
+        <!--slide properties-->
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+            <img src="image-1.jpg" alt="image-1.jpg" width="1100" height="500">
+        </div>
+         <div class="carousel-item">
+            <img src="image-2.jpg" alt="image-2.jpg"  width="1100" height="500">
+        </div>
+         <div class="carousel-item">
+            <img src="image-3.jpg" alt="image-3.jpg"  width="1100" height="500">
+        </div>
+        </div>
+        </div>
+       <div class="container text-center">
+    <header>
+        <h3>ADMIN PAGE</h3>
+        <div class="input-wrapper">
+            <input type="text" placeholder="Item" id="Item" class="Input">
+            <input type="number" placeholder="Price" id="Price" class="Input">
+        </div>
+        <button class="btn-info" onclick="admin()">Add</button>
+        <div class="footer-nav">
+            <button class="btn-nav" onclick="home()">HOME</button>
+            <button class="btn-nav" onclick="bill()">BILLING</button>
+        </div>
+    </header>
+</div>
+
+    <script src="bootstrap.min.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+

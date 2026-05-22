@@ -1,0 +1,79 @@
+/* Full page styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-image: url('image4.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+/* Carousel Image Fix */
+.carousel-inner img {
+   padding-top: 5%;
+   padding-left:25% ;
+    width: 70%;
+    height: 500px;
+    object-fit: cover; /* Image stretch aagama iruka */
+}
+
+/* Main Container */
+.container {
+    margin: 30px auto;
+    width: 80%;
+    max-width: 600px;
+    background: rgba(0, 0, 0, 0.7); 
+    padding: 30px;
+    border-radius: 15px;
+    color: white;
+}
+
+
+/* Admin Page Title */
+h3{
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+/* Input Fields */
+.Input {
+    padding: 12px;
+    width: 40%;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+   text-align: center;
+}
+
+/* Buttons Styling */
+button {
+    background-color: #17a2b8; /* Teal blue color */
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    margin: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #138496;
+    transform: scale(1.05);
+}
+
+/* Specific button placements */
+.add-btn {
+    display: block;
+    margin: 0 auto 30px;
+}
+
+.footer-nav {
+  margin-top: 20px;
+}
+
+
+

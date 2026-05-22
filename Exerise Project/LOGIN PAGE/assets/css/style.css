@@ -1,0 +1,41 @@
+body{
+    background-color: rgb(178, 208, 126);
+}
+
+div.container{
+    border: 1px solide #b92525;
+}
+  
+ .bg{
+    padding: 10px;
+    background-color: #c9c0b4;
+    border: 1px solid rgb(192, 174, 174);
+ }
+  .color-1{
+       padding: 10px;
+       background-color: #b9b2c7;
+       color: #000000;
+  }
+   
+  .hight-500{
+    min-height: 500px;
+  }
+.p40{
+    padding: 40;
+}
+div.container2{
+    border: 1px solide #25b925;
+}
+.div.container2.bg{
+    padding: 10px;
+    background-color: #8aa72c;
+    border: 1px solid #b26464;
+ }
+ .div.container2.p30{
+    padding: 30;
+ }
+ .color-2{
+       padding: 10px;
+       background-color: #5b2fad;
+       color: #000000;
+  }

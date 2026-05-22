@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show Details</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg"></div>
+
+  <!-- Form -->
+  <div class="form-container">
+    <h2>Student Details</h2>
+    <form id="studentForm">
+      <input type="text" id="name" placeholder="Name" required>
+      <input type="date" id="dob" required>
+      <input type="number" id="age" placeholder="Age" required>
+      <input type="text" id="blood" placeholder="Blood Group" required>
+      <input type="text" id="qualification" placeholder="Qualification" required>
+      <button type="submit">Add Details</button>
+      <button type="button" id="showBtn">Show Details</button>
+    </form>
+  </div>
+
+  <!-- Overlay Table -->
+  <div class="overlay" id="overlay">
+    <div class="overlay-content">
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>D.O.B</th>
+            <th>Age</th>
+            <th>Blood Group</th>
+            <th>Qualification</th>
+          </tr>
+        </thead>
+        <tbody id="studentTable"></tbody>
+      </table>
+      <button id="closeBtn">Close</button>
+    </div>
+  </div>
+    <script src="jquery.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Details</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+    <div class="form-wrapper" id="formWrapper">
+        <div class="form-container">
+            <div class="header">
+                 <h3>Student Details</h3>
+            </div>
+               
+            <form id="studentForm">
+                <div class="input-group">
+                    <input type="text" placeholder="NAME" id="name" required>
+                </div>
+                <div class="input-group">
+                    <input type="date" id="dob" required>
+                </div>
+                <div class="input-group">
+                    <input type="number" placeholder="AGE" id="age" required>
+                </div>
+                <div class="input-group">
+                    <input type="text" placeholder="BLOOD GROUP" id="blood" required>
+                </div>
+                <div class="input-group">
+                    <input type="text" placeholder="QUALIFICATION" id="qualification" required>
+                </div>
+
+                <button type="submit" class="btn">Submit</button>
+                <button type="button" class="btn" id="showDetailsBtn">Show Details</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="table-wrapper hidden" id="tableWrapper">
+        <div class="table-container">
+            <table id="studentTable">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>D.O.B</th>
+                        <th>Age</th>
+                        <th>Blood Group</th>
+                        <th>Qualification</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                    </tbody>
+            </table>
+            <button class="btn back-btn" id="backToFormBtn">Add Details</button>
+        </div>
+    </div>
+     <script src="jquery.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

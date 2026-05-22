@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>kalvi page</title>
+</head>
+<body>
+    <h2>Todo List</h2>
+    <ul id="todoList"></ul>
+    <div>
+        <input id="addTask" type="text">
+        <button id="submit">Add Task</button>
+    </div>
+    <h3>Completed</h3>
+    <ul id="doneList"></ul>
+    
+    <script>
+    let submit = document.getElementById('submit');
+    let addTask = document.getElementById('addTask');
+    let todoList = document.getElementById('todoList');
+    let doneList = document.getElementById('doneList');
+    let list = [];
+
+    submit.addEventListener('click', () => {
+        if(addTask.value !== ''){
+            list.push(addTask.value);
+            todoList.innerHTML += 
+              '<li id="'+(list.length-1)+'">'+
+              '<button onclick="completed('+ (list.length-1) +')">' +
+              addTask.value +
+              '</button></li>';
+            addTask.value = '';
+        }
+    });
+
+    function completed(id){
+        doneList.innerHTML += '<li>'+list[id]+'</li>';
+        document.getElementById(id).style.display = "none";
+    }
+    </script>
+</body>
+</html>

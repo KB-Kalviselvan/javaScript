@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Register Form</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+</head>
+<body>
+
+    <div class="form-wrapper">
+        <div class="form-container" id="loginForm">
+            <div class="header">LOGIN-FORM</div>
+            <form>
+                <div class="input-box">
+                    <input type="text" placeholder="Username or Email-Id">
+                </div>
+                <div class="input-box password-field">
+                    <input type="password" id="loginPass" placeholder="password">
+                    <i class="fa-solid fa-eye" id="toggleLogin"></i>
+                </div>
+                <button type="submit" class="submit-btn login-gradient">Log-in</button>
+                <p class="switch-text">Create a new account <a href="#" id="toSignup">Sign-Up?</a></p>
+            </form>
+        </div>
+
+        <div class="form-container" id="registerForm" style="display: none;">
+            <div class="header">REGISTER-FORM</div>
+            <form>
+                <div class="input-box">
+                    <input type="text" placeholder="Name">
+                </div>
+                <div class="input-box">
+                    <input type="email" placeholder="Email-Id">
+                </div>
+                <div class="input-box password-field">
+                    <input type="password" id="regPass" placeholder="Password">
+                    <i class="fa-solid fa-eye" id="toggleReg"></i>
+                </div>
+                <button type="submit" class="submit-btn reg-gradient">Sign-Up</button>
+                <p class="switch-text">Already have an account? <a href="#" id="toLogin">Login?</a></p>
+            </form>
+        </div>
+    </div>
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Image-la irukura madhiri gradient */
+  background: linear-gradient(to bottom right, #bf2e34, #753682);
+}
+
+main {
+  position: relative;
+  width: 1000px;
+  height: 600px;
+  background-color: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(20px);
+  filter: drop-shadow(0 20px 50px rgba(0, 0, 0, 0.2));
+  display: flex;
+  border-radius: 9px;
+  overflow: hidden;
+}
+
+.player {
+  flex: 50%;
+  padding: 90px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.75s;
+}
+
+/* Active player highlight */
+.player--active {
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+.name {
+  font-size: 40px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.score {
+  font-size: 80px;
+  font-weight: 300;
+  color: #c73359;
+  margin-bottom: auto;
+}
+
+.current {
+  background-color: #c73359;
+  color: #fff;
+  width: 60%;
+  border-radius: 9px;
+  padding: 20px;
+  text-align: center;
+}
+
+.current-label {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.current-score {
+  font-size: 30px;
+}
+
+/* Middle Elements Positioning */
+.btn {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(255, 255, 255, 0.8);
+  border: none;
+  border-radius: 50px;
+  padding: 10px 30px;
+  font-family: inherit;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.btn--new { top: 40px; }
+.btn--roll { top: 400px; }
+.btn--hold { top: 480px; }
+
+.dice {
+  position: absolute;
+  left: 50%;
+  top: 160px;
+  transform: translateX(-50%);
+  height: 100px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+}
+
+.player--winner {
+  background-color: #2f2f2f; /* Winner-ku dark background */
+}
+
+.player--winner .name {
+  font-weight: 700;
+  color: #60b032; /* Green color-la name maarum */
+}
+
+.hidden {
+  display: none;
+}
+
+
